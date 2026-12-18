@@ -1,0 +1,292 @@
+{
+  "description": "Generated test evaluation corpus (see scripts/build_eval_corpus.py). Text: Wikipedia, CC BY-SA 4.0.",
+  "split": "test",
+  "seed": 29,
+  "config": {
+    "seed": 29,
+    "n_base": 14,
+    "exact": 2,
+    "partial": 2,
+    "mild": 2,
+    "strong": 2,
+    "cross": 3,
+    "header_fraction": 0.6,
+    "donors": 2
+  },
+  "actual_prompt_fraction_of_written_docs": 0.5,
+  "documents": {
+    "sub_001.docx": {
+      "kind": "docx",
+      "relation": "independent",
+      "has_prompt_header": false,
+      "labels": [],
+      "article": "printing_press"
+    },
+    "sub_002.pdf": {
+      "kind": "pdf",
+      "relation": "independent",
+      "has_prompt_header": true,
+      "labels": [
+        "boilerplate_header"
+      ],
+      "article": "swot_analysis"
+    },
+    "sub_003.docx": {
+      "kind": "docx",
+      "relation": "independent",
+      "has_prompt_header": false,
+      "labels": [],
+      "article": "tea"
+    },
+    "sub_004.pdf": {
+      "kind": "pdf",
+      "relation": "independent",
+      "has_prompt_header": true,
+      "labels": [
+        "boilerplate_header"
+      ],
+      "article": "chess"
+    },
+    "sub_005.docx": {
+      "kind": "docx",
+      "relation": "independent",
+      "has_prompt_header": true,
+      "labels": [
+        "boilerplate_header"
+      ],
+      "article": "enterprise_resource_planning"
+    },
+    "sub_006.pdf": {
+      "kind": "pdf",
+      "relation": "independent",
+      "has_prompt_header": false,
+      "labels": [],
+      "article": "intermodal_container"
+    },
+    "sub_007.docx": {
+      "kind": "docx",
+      "relation": "independent",
+      "has_prompt_header": true,
+      "labels": [
+        "boilerplate_header"
+      ],
+      "article": "porters_five_forces_analysis"
+    },
+    "sub_008.docx": {
+      "kind": "docx",
+      "relation": "independent",
+      "has_prompt_header": false,
+      "labels": [],
+      "article": "telescope"
+    },
+    "sub_009.docx": {
+      "kind": "docx",
+      "relation": "independent",
+      "has_prompt_header": true,
+      "labels": [
+        "boilerplate_header"
+      ],
+      "article": "quality_control"
+    },
+    "sub_010.pdf": {
+      "kind": "pdf",
+      "relation": "independent",
+      "has_prompt_header": false,
+      "labels": [],
+      "article": "renaissance"
+    },
+    "sub_011.docx": {
+      "kind": "docx",
+      "relation": "independent",
+      "has_prompt_header": false,
+      "labels": [],
+      "article": "assembly_line"
+    },
+    "sub_012.docx": {
+      "kind": "docx",
+      "relation": "independent",
+      "has_prompt_header": true,
+      "labels": [
+        "boilerplate_header"
+      ],
+      "article": "franchising"
+    },
+    "sub_013.docx": {
+      "kind": "docx",
+      "relation": "independent",
+      "has_prompt_header": false,
+      "labels": [],
+      "article": "logistics"
+    },
+    "sub_014.docx": {
+      "kind": "docx",
+      "relation": "independent",
+      "has_prompt_header": true,
+      "labels": [
+        "boilerplate_header"
+      ],
+      "article": "competitive_advantage"
+    },
+    "sub_015.docx": {
+      "kind": "docx",
+      "relation": "exact_copy",
+      "has_prompt_header": false,
+      "labels": [],
+      "derived_from": "sub_010.pdf"
+    },
+    "sub_016.pdf": {
+      "kind": "pdf",
+      "relation": "exact_copy",
+      "has_prompt_header": true,
+      "labels": [
+        "boilerplate_header"
+      ],
+      "derived_from": "sub_004.pdf"
+    },
+    "sub_017.docx": {
+      "kind": "docx",
+      "relation": "partial_copy",
+      "has_prompt_header": false,
+      "labels": [],
+      "derived_from": "sub_001.docx",
+      "copied_words": 216
+    },
+    "sub_018.pdf": {
+      "kind": "pdf",
+      "relation": "partial_copy",
+      "has_prompt_header": false,
+      "labels": [],
+      "derived_from": "sub_009.docx",
+      "copied_words": 140
+    },
+    "sub_019.docx": {
+      "kind": "docx",
+      "relation": "paraphrase_mild",
+      "has_prompt_header": true,
+      "labels": [
+        "boilerplate_header"
+      ],
+      "derived_from": "sub_002.pdf"
+    },
+    "sub_020.pdf": {
+      "kind": "pdf",
+      "relation": "paraphrase_mild",
+      "has_prompt_header": false,
+      "labels": [],
+      "derived_from": "sub_012.docx"
+    },
+    "sub_021.pdf": {
+      "kind": "pdf",
+      "relation": "paraphrase_strong",
+      "has_prompt_header": true,
+      "labels": [
+        "boilerplate_header"
+      ],
+      "derived_from": "sub_013.docx"
+    },
+    "sub_022.docx": {
+      "kind": "docx",
+      "relation": "paraphrase_strong",
+      "has_prompt_header": true,
+      "labels": [
+        "boilerplate_header"
+      ],
+      "derived_from": "sub_006.pdf"
+    },
+    "sub_023.mp4": {
+      "kind": "mp4",
+      "relation": "cross_modal",
+      "derived_from": "sub_003.docx",
+      "voice": "us",
+      "source_page": 2,
+      "labels": [],
+      "spoken_words": 63
+    },
+    "sub_024.mp4": {
+      "kind": "mp4",
+      "relation": "cross_modal",
+      "derived_from": "sub_005.docx",
+      "voice": "gb",
+      "source_page": 2,
+      "labels": [],
+      "spoken_words": 79
+    },
+    "sub_025.mp4": {
+      "kind": "mp4",
+      "relation": "cross_modal",
+      "derived_from": "sub_008.docx",
+      "voice": "us",
+      "source_page": 2,
+      "labels": [],
+      "spoken_words": 59
+    }
+  },
+  "true_pairs": [
+    {
+      "a": "sub_010.pdf",
+      "b": "sub_015.docx",
+      "type": "exact_copy",
+      "expected_match": true
+    },
+    {
+      "a": "sub_004.pdf",
+      "b": "sub_016.pdf",
+      "type": "exact_copy",
+      "expected_match": true
+    },
+    {
+      "a": "sub_001.docx",
+      "b": "sub_017.docx",
+      "type": "partial_copy",
+      "expected_match": true
+    },
+    {
+      "a": "sub_009.docx",
+      "b": "sub_018.pdf",
+      "type": "partial_copy",
+      "expected_match": true
+    },
+    {
+      "a": "sub_002.pdf",
+      "b": "sub_019.docx",
+      "type": "paraphrase_mild",
+      "expected_match": true
+    },
+    {
+      "a": "sub_012.docx",
+      "b": "sub_020.pdf",
+      "type": "paraphrase_mild",
+      "expected_match": true
+    },
+    {
+      "a": "sub_013.docx",
+      "b": "sub_021.pdf",
+      "type": "paraphrase_strong",
+      "expected_match": true
+    },
+    {
+      "a": "sub_006.pdf",
+      "b": "sub_022.docx",
+      "type": "paraphrase_strong",
+      "expected_match": true
+    },
+    {
+      "a": "sub_003.docx",
+      "b": "sub_023.mp4",
+      "type": "cross_modal",
+      "expected_match": true
+    },
+    {
+      "a": "sub_005.docx",
+      "b": "sub_024.mp4",
+      "type": "cross_modal",
+      "expected_match": true
+    },
+    {
+      "a": "sub_008.docx",
+      "b": "sub_025.mp4",
+      "type": "cross_modal",
+      "expected_match": true
+    }
+  ]
+}

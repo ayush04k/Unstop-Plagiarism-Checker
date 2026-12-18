@@ -1,0 +1,263 @@
+{
+  "description": "Synthetic ground truth for the Submission Integrity engine. All text is original/synthetic.",
+  "generation": "python scripts/build_dataset.py",
+  "notes": [
+    "All case_* documents share the same ~150-word case prompt on page 1 (Scenario 4: benign boilerplate). Only the pairs listed below are true plagiarism; topical similarity between different answers to the same case is NOT plagiarism.",
+    "case_ai_generated.docx was written by an LLM (Claude) for this test; every other text was written by hand-crafted synthetic prose, so AI-detector scores on them are expected to be low.",
+    "Real-world material: three submissions use Wikipedia text (CC BY-SA 4.0, attribution in reference_kb/SOURCES.md). The Wikipedia articles are also stored as offline snapshots in reference_kb/wikipedia/ and act as the fallback reference library.",
+    "Dataset size: 18 submissions. The brief suggests 10-15 for the dataset and 10-20 for the Scenario 5 stress test; the three Wikipedia-based files were added deliberately for realism (see README Assumptions).",
+    "Spoken audio was synthesised with Piper (en_US-lessac-medium); real accented speech would be harder."
+  ],
+  "documents": {
+    "case_alpha.pdf": {
+      "kind": "pdf",
+      "role": "original; source of the copy and of the video script",
+      "labels": [
+        "peer_copy_source",
+        "cross_modal_source",
+        "boilerplate_header"
+      ]
+    },
+    "case_alpha_copy.pdf": {
+      "kind": "pdf",
+      "role": "verbatim copy of case_alpha.pdf body",
+      "labels": [
+        "peer_copy",
+        "boilerplate_header"
+      ]
+    },
+    "case_beta.pdf": {
+      "kind": "pdf",
+      "role": "original independent answer",
+      "labels": [
+        "clean",
+        "boilerplate_header"
+      ]
+    },
+    "case_gamma.pdf": {
+      "kind": "pdf",
+      "role": "original independent answer",
+      "labels": [
+        "clean",
+        "boilerplate_header"
+      ]
+    },
+    "case_delta.pdf": {
+      "kind": "pdf",
+      "role": "original answer except one paragraph copied from reference KB",
+      "labels": [
+        "external_copy",
+        "boilerplate_header"
+      ]
+    },
+    "empty_zero_byte.pdf": {
+      "kind": "pdf",
+      "role": "zero-byte file",
+      "labels": [
+        "degraded"
+      ]
+    },
+    "case_epsilon.docx": {
+      "kind": "docx",
+      "role": "original independent answer",
+      "labels": [
+        "clean",
+        "boilerplate_header"
+      ]
+    },
+    "case_zeta.docx": {
+      "kind": "docx",
+      "role": "original independent answer",
+      "labels": [
+        "clean",
+        "boilerplate_header"
+      ]
+    },
+    "case_ai_generated.docx": {
+      "kind": "docx",
+      "role": "written by an LLM (Claude) in chatbot style",
+      "labels": [
+        "ai_generated",
+        "boilerplate_header"
+      ]
+    },
+    "urban_agri_source.docx": {
+      "kind": "docx",
+      "role": "original essay; source of paraphrase",
+      "labels": [
+        "paraphrase_source"
+      ]
+    },
+    "urban_agri_reworded.docx": {
+      "kind": "docx",
+      "role": "same arguments, reworded with synonyms",
+      "labels": [
+        "paraphrase"
+      ]
+    },
+    "corrupt_not_a_docx.docx": {
+      "kind": "docx",
+      "role": "plain text with .docx extension (invalid zip)",
+      "labels": [
+        "degraded"
+      ]
+    },
+    "pitch_crossmodal.mp4": {
+      "kind": "mp4",
+      "role": "reads case_alpha.pdf page 2 paragraph 1 aloud (1.5 s lead silence)",
+      "labels": [
+        "cross_modal_copy"
+      ]
+    },
+    "pitch_original.mp4": {
+      "kind": "mp4",
+      "role": "original spoken pitch",
+      "labels": [
+        "clean"
+      ]
+    },
+    "pitch_silent.mp4": {
+      "kind": "mp4",
+      "role": "video with no audio stream",
+      "labels": [
+        "degraded"
+      ]
+    },
+    "wiki_copy_vertical_integration.pdf": {
+      "kind": "pdf",
+      "role": "pastes the first two paragraphs of the Wikipedia article 'Vertical integration' verbatim (page 1) plus original commentary",
+      "labels": [
+        "external_copy",
+        "wikipedia_verbatim"
+      ]
+    },
+    "wiki_paraphrase_lean.docx": {
+      "kind": "docx",
+      "role": "reworded version of the opening of the Wikipedia article 'Lean manufacturing' (page 1) plus original commentary",
+      "labels": [
+        "external_paraphrase",
+        "wikipedia_paraphrase"
+      ]
+    },
+    "pitch_wiki_readaloud.mp4": {
+      "kind": "mp4",
+      "role": "reads the opening of the Wikipedia article 'Bicycle' aloud",
+      "labels": [
+        "external_copy",
+        "cross_modal_external"
+      ]
+    }
+  },
+  "true_pairs": [
+    {
+      "a": "case_alpha.pdf",
+      "b": "case_alpha_copy.pdf",
+      "type": "exact_copy",
+      "expected_match": true,
+      "note": "entire answer body identical; only team name in header/footer differs"
+    },
+    {
+      "a": "case_alpha.pdf",
+      "b": "pitch_crossmodal.mp4",
+      "type": "cross_modal",
+      "expected_match": true,
+      "a_location": {
+        "page": 2
+      },
+      "b_location": {
+        "timestamp_s": [
+          1.5,
+          27.2
+        ]
+      },
+      "note": "spoken text == alpha page 2 paragraph 1"
+    },
+    {
+      "a": "case_alpha_copy.pdf",
+      "b": "pitch_crossmodal.mp4",
+      "type": "cross_modal",
+      "expected_match": true,
+      "note": "same text also appears in the copy"
+    },
+    {
+      "a": "urban_agri_source.docx",
+      "b": "urban_agri_reworded.docx",
+      "type": "paraphrase",
+      "expected_match": true,
+      "note": "same arguments, low lexical overlap; embeddings should still match"
+    }
+  ],
+  "external_copies": [
+    {
+      "file": "case_delta.pdf",
+      "kb_article": "supply_chain_resilience.txt",
+      "kind": "verbatim",
+      "location": {
+        "page": 2
+      },
+      "note": "one paragraph copied verbatim from the synthetic KB article"
+    },
+    {
+      "file": "wiki_copy_vertical_integration.pdf",
+      "kb_article": "wikipedia/vertical_integration.txt",
+      "kind": "verbatim",
+      "location": {
+        "page": 1
+      },
+      "note": "two Wikipedia paragraphs pasted verbatim"
+    },
+    {
+      "file": "wiki_paraphrase_lean.docx",
+      "kb_article": "wikipedia/lean_manufacturing.txt",
+      "kind": "paraphrase",
+      "location": {
+        "page": 1
+      },
+      "note": "Wikipedia opening reworded; harder case, lower score expected"
+    },
+    {
+      "file": "pitch_wiki_readaloud.mp4",
+      "kb_article": "wikipedia/bicycle.txt",
+      "kind": "spoken_verbatim",
+      "location": {
+        "timestamp_s": [
+          0,
+          25
+        ]
+      },
+      "note": "Wikipedia opening read aloud"
+    }
+  ],
+  "expected_flag_documents": {
+    "peer": [
+      "case_alpha.pdf",
+      "case_alpha_copy.pdf",
+      "pitch_crossmodal.mp4",
+      "urban_agri_source.docx",
+      "urban_agri_reworded.docx"
+    ],
+    "external": [
+      "case_delta.pdf",
+      "wiki_copy_vertical_integration.pdf",
+      "pitch_wiki_readaloud.mp4"
+    ],
+    "external_paraphrase": [
+      "wiki_paraphrase_lean.docx"
+    ],
+    "ai": [
+      "case_ai_generated.docx"
+    ],
+    "degraded": [
+      "empty_zero_byte.pdf",
+      "corrupt_not_a_docx.docx",
+      "pitch_silent.mp4"
+    ],
+    "clean": [
+      "case_beta.pdf",
+      "case_gamma.pdf",
+      "case_epsilon.docx",
+      "case_zeta.docx",
+      "pitch_original.mp4"
+    ]
+  }
+}

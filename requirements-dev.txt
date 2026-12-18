@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest
+scikit-learn        # scripts/train_ai_detector.py only
+reportlab           # scripts/build_dataset.py, build_eval_corpus.py (write the synthetic PDFs)
+piper-tts           # same scripts (synthesise speech for the test videos)

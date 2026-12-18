@@ -1,0 +1,5 @@
+Supply Chain Resilience (synthetic reference article)
+
+Supply chain resilience refers to the ability of a network of suppliers, manufacturers and distributors to anticipate disruptions, absorb their impact and recover quickly. Resilient networks typically combine supplier diversification, strategic inventory buffers, and real-time visibility into shipments, which allows managers to reroute orders before delays reach customers.
+
+Disruptions come in many forms, including natural disasters, labour disputes, port congestion and sudden changes in trade policy. Companies that map their suppliers beyond the first tier usually discover hidden concentrations of risk that were invisible in routine reporting.

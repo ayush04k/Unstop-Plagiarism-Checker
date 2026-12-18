@@ -1,0 +1,64 @@
+{
+  "document_id": "pitch_wiki_readaloud.mp4",
+  "file_type": "video",
+  "status": "ok",
+  "warnings": [],
+  "total_integrity_risk": 100.0,
+  "risk_level": "high",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 100.0,
+    "ai_generated_probability": 0.126
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [
+    {
+      "chunk_id": "pitch_wiki_readaloud.mp4#000",
+      "location": "00:00:00 - 00:00:27",
+      "text": "A bicycle, also called a pedal cycle, bike, push bike or cycle, is a human powered or motor assisted, pedal driven, single track vehicle, with two wheels attached to a frame, one behind the other. A bicycle rider is called a cyclist or bicyclist. The bicycle was invented in Europe in the 19th century. By the early 21st century, there were more than one billion bicycles. Bicycles are the principal…",
+      "source": "local_kb",
+      "source_title": "Bicycle",
+      "source_url": "https://en.wikipedia.org/wiki/Bicycle",
+      "reference_text": "A bicycle, also called a pedal cycle, bike, push-bike or cycle, is a human-powered or motor-assisted, pedal-driven, single-track vehicle, with two wheels attached to a frame, one behind the other. A bicycle rider is called a cyclist or bicyclist. The bicycle was invented in Europe in the 19th century. By the early 21st century, there were more than 1 billion bicycles. Bicycles are the principal m…",
+      "similarity_score": 0.9764
+    }
+  ],
+  "matched_documents": {},
+  "ai_detail": {
+    "reliable": false,
+    "note": "76 words: single short window, treat as weak evidence",
+    "window_probabilities": [
+      0.126
+    ],
+    "flagged_windows": []
+  },
+  "boilerplate": {
+    "words_removed": 0,
+    "share_of_text": 0.0,
+    "examples": []
+  },
+  "external_sources": {
+    "used": [
+      "local_kb"
+    ],
+    "failures": []
+  },
+  "stats": {
+    "duration_s": 27.6,
+    "language": "en",
+    "whisper_model": "small",
+    "n_units": 7,
+    "n_chunks": 1,
+    "n_words": 76,
+    "seconds": 5.47,
+    "template_words_removed": 0,
+    "n_chunks_after_template_filter": 1
+  },
+  "explanations": [
+    "Overall integrity risk 100.0/100 (high); it is the strongest of the three signals (peer 0.0%, external 100.0%, AI 0.13 x0.7).",
+    "Peer similarity: no passage reached the match threshold (0.75) against any other submission (closest chunk score 0.30).",
+    "External similarity: 100.0% of the text closely matches published reference material: Bicycle (local_kb).",
+    "AI-generated probability 0.13. This is a statistical estimate trained on 2022-era ChatGPT text; a HIGH value is a reason to look closer, a LOW value does not prove human authorship (newer models can score low). (76 words: single short window, treat as weak evidence)"
+  ]
+}

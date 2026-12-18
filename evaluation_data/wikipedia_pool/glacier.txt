@@ -1,0 +1,43 @@
+Glacier
+Source: https://en.wikipedia.org/wiki/Glacier (revision 1389978111). Wikipedia, CC BY-SA 4.0.
+
+A glacier (US:  ; UK:   or  ) is a persistent body of natural ice, a form of
+rock, that is constantly moving under its own weight. A glacier forms where the accumulation of snow exceeds its ablation over many years, often centuries. It slowly flows and deforms under stresses induced by gravity, undergoing both ductile and brittle deformation, and acquiring distinguishing surface features, such as crevasses and seracs. As a glacier moves, it abrades underlying rock and debris to create glacial landforms, such as cirques, moraines, and fjords. Although a glacier may flow into a body of water, and can include ice shelves and ice tongues, it originates only on land and is distinct from the much thinner sea ice and lake ice that form on the surface of freezing bodies of water.
+On Earth, 99% of glacial ice is contained within vast ice sheets (also known as "continental glaciers") in the polar regions, but glaciers may be found in mountain ranges on every continent other than the Australian mainland, including Oceania's high-latitude oceanic island countries such as New Zealand. Between latitudes 35°N and 35°S, glaciers occur only in the Himalayas, Andes, and a few high mountains in East Africa, Mexico, New Guinea and on Zard-Kuh in Iran. With more than 7,000 known glaciers, Pakistan has more glacial ice than any other country outside the polar regions. Glaciers cover about 10% of Earth's land surface. Continental glaciers cover nearly 13 million km2 (5 million sq mi) or about 98% of Antarctica's 13.2 million km2 (5.1 million sq mi), with an average thickness of ice 2,100 m (7,000 ft). Greenland and Patagonia also have huge expanses of continental glaciers. The volume of glaciers, not including the ice sheets of Antarctica and Greenland, has been estimated at 170,000 km3.
+Glacial ice is the largest reservoir of fresh water on Earth, holding with ice sheets about 69% of the world's freshwater. Many glaciers from temperate, alpine and seasonal polar climates store water as ice during the colder seasons and release it later in the form of meltwater as warmer summer temperatures cause the glaciers to melt, creating a water source that is especially important for plants, animals and human uses when other sources may be scant. However, within high-altitude and Antarctic environments, the seasonal temperature difference is often not sufficient to release meltwater.
+Since glacial mass is affected by long-term climatic changes, e.g., precipitation, mean temperature, and cloud cover, glacial mass changes are considered among the most sensitive indicators of climate change and are a major source of variations in sea level.
+A large piece of compressed ice, or a glacier, appears blue, as large quantities of water appear blue, because water molecules absorb other colors more efficiently than blue. The other reason for the blue color of glaciers is the lack of air bubbles. Air bubbles, which give a white color to ice, are squeezed out by pressure increasing the created ice's density.
+
+
+== Etymology and terminology ==
+The word glacier is a loanword from French and goes back, via Franco-Provençal, to the Vulgar Latin glaciārium, derived from the Late Latin glacia, and ultimately Latin glaciēs, meaning "ice". Processes and features caused by or related to glaciers are described as glacial. The process of glacier establishment, growth and flow is called glaciation. The corresponding area of study is called glaciology. Glaciers are important components of the global cryosphere.
+
+
+== Types ==
+
+
+=== Classification by size, shape and behavior ===
+
+Glaciers are categorized by their morphology, thermal characteristics, and behavior. Alpine glaciers form on the crests and slopes of mountains. A glacier that fills a valley is called a valley glacier, or alternatively, an alpine glacier or mountain glacier. A large body of glacial ice astride a mountain, mountain range, or volcano is termed an ice cap or ice field. Ice caps have an area less than 50,000 km2 (19,000 sq mi) by definition.
+Glacial bodies larger than 50,000 km2 (19,000 sq mi) are called ice sheets or continental glaciers. Several kilometers deep, they obscure the underlying topography. Only nunataks protrude from their surfaces. The only extant ice sheets are the two that cover most of Antarctica and Greenland. They contain vast quantities of freshwater, enough that if both melted, global sea levels would rise by over 70 m (230 ft). Portions of an ice sheet or cap that extend into water are called ice shelves; they tend to be thin with limited slopes and reduced velocities. Narrow, fast-moving sections of an ice sheet are called ice streams. In Antarctica, many ice streams drain into large ice shelves. Some drain directly into the sea, often with an ice tongue, like Mertz Glacier.
+Tidewater glaciers are glaciers that terminate in the sea, including most glaciers flowing from Greenland, Antarctica, Baffin, Devon, and Ellesmere Islands in Canada, Southeast Alaska, and the Northern and Southern Patagonian Ice Fields. As the ice reaches the sea, pieces break off or calve, forming icebergs. Most tidewater glaciers calve above sea level, which often results in a tremendous impact as the iceberg strikes the water. Tidewater glaciers undergo centuries-long cycles of advance and retreat that are much less affected by climate change than other glaciers.
+
+
+=== Classification by thermal state ===
+
+Thermally, a temperate glacier is at a melting point throughout the year, from its surface to its base. The ice of a polar glacier is always below the freezing threshold from the surface to its base, although the surface snowpack may experience seasonal melting. A subpolar glacier includes both temperate and polar ice, depending on the depth beneath the surface and position along the length of the glacier. In a similar way, the thermal regime of a glacier is often described by its basal temperature. A cold-based glacier is below freezing at the ice-ground interface and is thus frozen to the underlying substrate. A warm-based glacier is above or at freezing at the interface and is able to slide at this contact. This contrast is thought to a large extent to govern the ability of a glacier to effectively erode its bed, as sliding ice promotes plucking at rock from the surface below. Glaciers which are partly cold-based and partly warm-based are known as polythermal.
+
+
+== Formation ==
+
+Glaciers form where the accumulation of snow and ice exceeds ablation. A glacier usually originates from a cirque landform (alternatively known as a corrie or as a cwm) – a typically armchair-shaped geological feature (such as a depression between mountains enclosed by arêtes) – which collects and compresses through gravity the snow that falls into it. This snow accumulates and refreezes, turning into névé (granular snow). Further crushing of the individual snowflakes and expelling the air from the snow turns it into firn and eventually "glacial ice". This glacial ice will fill the cirque until it "overflows" through a geological weakness or vacancy from the edge of the cirque called the "lip" or threshold. When the mass of snow and ice reaches sufficient thickness, it begins to move by a combination of surface slope, gravity, and pressure. On steeper slopes, this can occur with as little as 15 m (49 ft) of snow-ice.
+In temperate glaciers, snow repeatedly freezes and thaws, changing into granular ice or névé. Under the pressure of the layers of ice and snow above it, this granular snow fuses into denser firn. Over a period of years, layers of firn undergo further compaction and become glacial ice. Glacier ice is slightly more dense than ice formed from frozen water because glacier ice contains fewer trapped air bubbles.
+
+
+== Color ==
+Glacial ice has a distinctive blue tint because it absorbs some red light due to an overtone of the infrared OH stretching mode of the water molecule. Liquid water appears blue for the same reason. The blue of glacier ice is sometimes misattributed to Rayleigh scattering of bubbles in the ice.
+
+
+== Structure ==
+
+A glacier originates at a location called its glacier head and terminates at its glacier foot, snout, or terminus.

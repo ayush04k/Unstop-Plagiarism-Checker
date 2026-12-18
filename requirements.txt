@@ -1,0 +1,10 @@
+# Runtime dependencies (CPU only). Tested on Python 3.13; should work on 3.9+.
+numpy
+pypdf
+python-docx
+sentence-transformers   # embeddings (all-MiniLM-L6-v2, ~90 MB)
+faiss-cpu               # vector index (the code falls back to NumPy if FAISS is missing)
+faster-whisper          # MP4 -> transcript (CTranslate2, int8 on CPU)
+av>=14,<16              # pinned: av 19 breaks faster-whisper 1.2.x (metadata_errors kwarg)
+transformers            # distilgpt2 for the AI-generation estimator
+torch                   # setup.sh installs the small CPU build first: pip install torch --index-url https://download.pytorch.org/whl/cpu

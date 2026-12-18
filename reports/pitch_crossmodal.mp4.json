@@ -1,0 +1,115 @@
+{
+  "document_id": "pitch_crossmodal.mp4",
+  "file_type": "video",
+  "status": "ok",
+  "warnings": [],
+  "total_integrity_risk": 100.0,
+  "risk_level": "high",
+  "scores": {
+    "peer_similarity_percentage": 100.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 0.0
+  },
+  "peer_matches": [
+    {
+      "chunk_id": "pitch_crossmodal.mp4#000",
+      "location": "00:00:01 - 00:00:27",
+      "text": "The core competitive advantage should rely on vertical integration of the frame supply chain by acquiring a minority stake in a regional frame fabricator and eventually moving frame welding in-house. Meridian can convert its most volatile input cost into a controllable internal cost. We estimate that this move would recover roughly 2 percentage points of margin within 18 months, while also shorte…",
+      "matched_document_id": "case_alpha_copy.pdf",
+      "matched_chunk_id": "case_alpha_copy.pdf#001",
+      "matched_location": "page 2",
+      "matched_text": "The core competitive advantage should rely on vertical integration of the frame supply chain. By acquiring a minority stake in a regional frame fabricator and eventually moving frame welding in-house, Meridian can convert its most volatile input cost into a controllable internal cost. We estimate that this move would recover roughly two percentage points of margin within eighteen months, while al…",
+      "similarity_score": 0.9597,
+      "lexical_overlap_jaccard": 0.706,
+      "matched_timestamp": null,
+      "this_timestamp": "00:00:01 - 00:00:27",
+      "cross_modal": true
+    },
+    {
+      "chunk_id": "pitch_crossmodal.mp4#000",
+      "location": "00:00:01 - 00:00:27",
+      "text": "The core competitive advantage should rely on vertical integration of the frame supply chain by acquiring a minority stake in a regional frame fabricator and eventually moving frame welding in-house. Meridian can convert its most volatile input cost into a controllable internal cost. We estimate that this move would recover roughly 2 percentage points of margin within 18 months, while also shorte…",
+      "matched_document_id": "case_alpha.pdf",
+      "matched_chunk_id": "case_alpha.pdf#001",
+      "matched_location": "page 2",
+      "matched_text": "The core competitive advantage should rely on vertical integration of the frame supply chain. By acquiring a minority stake in a regional frame fabricator and eventually moving frame welding in-house, Meridian can convert its most volatile input cost into a controllable internal cost. We estimate that this move would recover roughly two percentage points of margin within eighteen months, while al…",
+      "similarity_score": 0.9597,
+      "lexical_overlap_jaccard": 0.706,
+      "matched_timestamp": null,
+      "this_timestamp": "00:00:01 - 00:00:27",
+      "cross_modal": true
+    }
+  ],
+  "multimodal_matches": [
+    {
+      "chunk_id": "pitch_crossmodal.mp4#000",
+      "location": "00:00:01 - 00:00:27",
+      "text": "The core competitive advantage should rely on vertical integration of the frame supply chain by acquiring a minority stake in a regional frame fabricator and eventually moving frame welding in-house. Meridian can convert its most volatile input cost into a controllable internal cost. We estimate that this move would recover roughly 2 percentage points of margin within 18 months, while also shorte…",
+      "matched_document_id": "case_alpha_copy.pdf",
+      "matched_chunk_id": "case_alpha_copy.pdf#001",
+      "matched_location": "page 2",
+      "matched_text": "The core competitive advantage should rely on vertical integration of the frame supply chain. By acquiring a minority stake in a regional frame fabricator and eventually moving frame welding in-house, Meridian can convert its most volatile input cost into a controllable internal cost. We estimate that this move would recover roughly two percentage points of margin within eighteen months, while al…",
+      "similarity_score": 0.9597,
+      "lexical_overlap_jaccard": 0.706,
+      "matched_timestamp": null,
+      "this_timestamp": "00:00:01 - 00:00:27",
+      "cross_modal": true
+    },
+    {
+      "chunk_id": "pitch_crossmodal.mp4#000",
+      "location": "00:00:01 - 00:00:27",
+      "text": "The core competitive advantage should rely on vertical integration of the frame supply chain by acquiring a minority stake in a regional frame fabricator and eventually moving frame welding in-house. Meridian can convert its most volatile input cost into a controllable internal cost. We estimate that this move would recover roughly 2 percentage points of margin within 18 months, while also shorte…",
+      "matched_document_id": "case_alpha.pdf",
+      "matched_chunk_id": "case_alpha.pdf#001",
+      "matched_location": "page 2",
+      "matched_text": "The core competitive advantage should rely on vertical integration of the frame supply chain. By acquiring a minority stake in a regional frame fabricator and eventually moving frame welding in-house, Meridian can convert its most volatile input cost into a controllable internal cost. We estimate that this move would recover roughly two percentage points of margin within eighteen months, while al…",
+      "similarity_score": 0.9597,
+      "lexical_overlap_jaccard": 0.706,
+      "matched_timestamp": null,
+      "this_timestamp": "00:00:01 - 00:00:27",
+      "cross_modal": true
+    }
+  ],
+  "external_matches": [],
+  "matched_documents": {
+    "case_alpha_copy.pdf": 0.9597,
+    "case_alpha.pdf": 0.9597
+  },
+  "ai_detail": {
+    "reliable": false,
+    "note": "73 words: single short window, treat as weak evidence",
+    "window_probabilities": [
+      0.0
+    ],
+    "flagged_windows": []
+  },
+  "boilerplate": {
+    "words_removed": 0,
+    "share_of_text": 0.0,
+    "examples": []
+  },
+  "external_sources": {
+    "used": [
+      "local_kb"
+    ],
+    "failures": []
+  },
+  "stats": {
+    "duration_s": 27.9,
+    "language": "en",
+    "whisper_model": "small",
+    "n_units": 7,
+    "n_chunks": 1,
+    "n_words": 73,
+    "seconds": 7.52,
+    "template_words_removed": 0,
+    "n_chunks_after_template_filter": 1
+  },
+  "explanations": [
+    "Overall integrity risk 100.0/100 (high); it is the strongest of the three signals (peer 100.0%, external 0.0%, AI 0.00 x0.7).",
+    "Peer similarity: 100.0% of this document's words (73 of 73) closely match text in other submissions: case_alpha_copy.pdf (best score 0.96), case_alpha.pdf (best score 0.96). This percentage describes THIS document only; a longer document that contains a short copied passage can score lower than the short one.",
+    "Cross-format match: the strongest involves a video transcript (score 0.96, video time 00:00:01 - 00:00:27).",
+    "External similarity: no close match in the offline reference library (online sources were not used).",
+    "AI-generated probability 0.00. This is a statistical estimate trained on 2022-era ChatGPT text; a HIGH value is a reason to look closer, a LOW value does not prove human authorship (newer models can score low). (73 words: single short window, treat as weak evidence)"
+  ]
+}

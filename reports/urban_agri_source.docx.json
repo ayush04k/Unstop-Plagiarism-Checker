@@ -1,0 +1,89 @@
+{
+  "document_id": "urban_agri_source.docx",
+  "file_type": "docx",
+  "status": "ok",
+  "warnings": [],
+  "total_integrity_risk": 77.8,
+  "risk_level": "high",
+  "scores": {
+    "peer_similarity_percentage": 77.8,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 0.001
+  },
+  "peer_matches": [
+    {
+      "chunk_id": "urban_agri_source.docx#000",
+      "location": "page 1",
+      "text": "Urban agriculture is often dismissed as a hobby for city dwellers with spare time, yet the evidence suggests it can meaningfully improve food security in dense neighbourhoods. Rooftop gardens, community plots and vertical farms shorten the distance between the grower and the consumer, which reduces spoilage and transport emissions. Fresh vegetables also become cheaper and easier to obtain in dist…",
+      "matched_document_id": "urban_agri_reworded.docx",
+      "matched_chunk_id": "urban_agri_reworded.docx#000",
+      "matched_location": "page 1",
+      "matched_text": "Many people treat city farming as a pastime for those with free weekends, but research indicates it can genuinely strengthen access to nutritious food in crowded districts. Growing produce on roofs, in shared allotments or in stacked indoor farms brings growers physically closer to buyers, cutting both waste during storage and emissions from trucking. Residents of areas long overlooked by large g…",
+      "similarity_score": 0.8097,
+      "lexical_overlap_jaccard": 0.161
+    },
+    {
+      "chunk_id": "urban_agri_source.docx#002",
+      "location": "page 2",
+      "text": "Critics point out that land in city centres is expensive and that yields per square metre are modest compared with rural farms. This objection is fair, and it explains why urban agriculture works best when it uses space that would otherwise sit empty, such as flat roofs, unused lots and the walls of tall buildings. Under those conditions the opportunity cost is low and the social benefits, includ…",
+      "matched_document_id": "urban_agri_reworded.docx",
+      "matched_chunk_id": "urban_agri_reworded.docx#002",
+      "matched_location": "page 2",
+      "matched_text": "Sceptics note that real estate downtown is costly and that output per square metre trails that of countryside farms. That criticism has merit, which is why city growing is most sensible when it occupies spaces otherwise left idle, for instance level rooftops, vacant plots and building facades. In such cases the cost of lost alternative use is small, and wider benefits such as learning opportuniti…",
+      "similarity_score": 0.7772,
+      "lexical_overlap_jaccard": 0.19
+    },
+    {
+      "chunk_id": "urban_agri_source.docx#000",
+      "location": "page 1",
+      "text": "Urban agriculture is often dismissed as a hobby for city dwellers with spare time, yet the evidence suggests it can meaningfully improve food security in dense neighbourhoods. Rooftop gardens, community plots and vertical farms shorten the distance between the grower and the consumer, which reduces spoilage and transport emissions. Fresh vegetables also become cheaper and easier to obtain in dist…",
+      "matched_document_id": "urban_agri_reworded.docx",
+      "matched_chunk_id": "urban_agri_reworded.docx#001",
+      "matched_location": "page 1",
+      "matched_text": "When a city depends wholly on distant suppliers, any hurricane, walkout or fuel crunch that halts shipments leaves it vulnerable. Although a web of modest neighbourhood growers could never substitute for industrial farming, it acts as a cushion that keeps essential vegetables on shelves through the opening days of an emergency.",
+      "similarity_score": 0.7585,
+      "lexical_overlap_jaccard": 0.097
+    }
+  ],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "matched_documents": {
+    "urban_agri_reworded.docx": 0.8097
+  },
+  "ai_detail": {
+    "reliable": true,
+    "note": "",
+    "window_probabilities": [
+      0.001
+    ],
+    "flagged_windows": []
+  },
+  "boilerplate": {
+    "words_removed": 0,
+    "share_of_text": 0.0,
+    "examples": []
+  },
+  "external_sources": {
+    "used": [
+      "local_kb"
+    ],
+    "failures": []
+  },
+  "stats": {
+    "n_pages": 2,
+    "page_basis": "explicit_breaks",
+    "n_units": 8,
+    "n_chunks": 3,
+    "n_words": 212,
+    "seconds": 0.01,
+    "template_words_removed": 0,
+    "n_chunks_after_template_filter": 3
+  },
+  "explanations": [
+    "Overall integrity risk 77.8/100 (high); it is the strongest of the three signals (peer 77.8%, external 0.0%, AI 0.00 x0.7).",
+    "Peer similarity: 77.8% of this document's words (165 of 212) closely match text in other submissions: urban_agri_reworded.docx (best score 0.81). This percentage describes THIS document only; a longer document that contains a short copied passage can score lower than the short one.",
+    "3 matched passage(s) share the same meaning but few identical words (word overlap below 50%): typical of paraphrasing / reworded copying rather than a verbatim copy.",
+    "External similarity: no close match in the offline reference library (online sources were not used).",
+    "AI-generated probability 0.00. This is a statistical estimate trained on 2022-era ChatGPT text; a HIGH value is a reason to look closer, a LOW value does not prove human authorship (newer models can score low)."
+  ]
+}

@@ -1,0 +1,45 @@
+E-commerce
+Source: https://en.wikipedia.org/wiki/E-commerce (revision 1391651064). Wikipedia, CC BY-SA 4.0.
+
+E-commerce (electronic commerce) refers to commercial activities including the electronic buying or selling products and services which are conducted on online platforms or over the Internet. E-commerce draws on technologies such as mobile commerce, electronic funds transfer, supply chain management, Internet marketing, online transaction processing, electronic data interchange (EDI), inventory management systems, and automated data collection systems. It is the largest segment of the electronics industry and is in turn driven by the technological advances of the semiconductor industry.
+
+
+== Defining e-commerce ==
+The term was coined and first employed by Robert Jacobson, Principal Consultant to the California State Assembly's Utilities & Commerce Committee, in the title and text of California's Electronic Commerce Act, carried by the late Committee Chairwoman Gwen Moore (D-L.A.) and enacted in 1984.
+E-commerce typically uses the web for at least a part of a transaction's life cycle although it may also use other technologies such as e-mail. Typical e-commerce transactions include the purchase of products (such as books from Amazon) or services (such as music downloads in the form of digital distribution such as the iTunes Store). There are three areas of e-commerce: online retailing, electronic markets, and online auctions. E-commerce is supported by electronic business. The existence value of e-commerce is to allow consumers to shop online and pay online through the Internet, saving the time and space of customers and enterprises, greatly improving transaction efficiency, especially for busy office workers, and also saving a lot of valuable time.
+E-commerce businesses may also employ some or all of the following:
+
+Online shopping for retail sales direct to consumers via web sites and mobile apps, conversational commerce via live chat, chatbots, and voice assistants.
+Providing or participating in online marketplaces, which process third-party business-to-consumer (B2C) or consumer-to-consumer (C2C) sales. Drop shipping is commonplace in such operations.
+Business-to-business (B2B) buying and selling. B2B, or what is referred to as business-to-business is defined by the Cambridge dictionary as business arrangements or trade between different businesses, rather than between businesses and the general public.
+Direct-to-Consumer (D2C) sales, in which manufacturers or brands sell directly to end customers without traditional retail intermediaries. This model has expanded rapidly with the growth of digital storefronts and Social commerce platforms such as Shopify, TikTok Shop, and Instagram Checkout.
+Data-driven marketing, gathering demographic and behavioral data through web analytics and social media.
+B2B electronic data interchange.
+Marketing to prospective and established customers by e-mail or fax (for example, with newsletters).
+Engaging in pretail for launching new products and services.
+Online financial exchanges for currency exchanges or trading purposes.
+There are five essential categories of e-commerce:
+
+Business-to-Business
+Business to Consumer Retail
+Business to Government
+Consumer-to-business
+Consumer to Consumer
+Direct-to-Consumer
+
+
+== Forms ==
+Contemporary electronic commerce can be classified into two categories. The first category is business based on types of goods sold (involves everything from ordering "digital" content for immediate online consumption, to ordering conventional goods and services, to "meta" services to facilitate other types of electronic commerce). The second category is based on the nature of the participant (B2B, B2C, C2B and C2C).
+On the institutional level, big corporations and financial institutions use the internet to exchange financial data to facilitate domestic and international business. Data integrity and security are pressing issues for electronic commerce.
+Aside from traditional e-commerce, the terms m-Commerce (mobile commerce) as well (around 2013) t-Commerce have also been used.
+
+
+== Governmental regulation ==
+In the United States, California's Electronic Commerce Act (1984), enacted by the Legislature, the more recent California Privacy Rights Act (2020), enacted through a popular election proposition and to control specifically how electronic commerce may be conducted in California. In the US in its entirety, electronic commerce activities are regulated more broadly by the Federal Trade Commission (FTC). These activities include the use of commercial e-mails, online advertising and consumer privacy. The CAN-SPAM Act of 2003 establishes national standards for direct marketing over e-mail. The Federal Trade Commission Act regulates all forms of advertising, including online advertising, and states that advertising must be truthful and non-deceptive. Using its authority under Section 5 of the FTC Act, which prohibits unfair or deceptive practices, the FTC has brought a number of cases to enforce the promises in corporate privacy statements, including promises about the security of consumers' personal information. As a result, any corporate privacy policy related to e-commerce activity may be subject to enforcement by the FTC.
+The Ryan Haight Online Pharmacy Consumer Protection Act of 2008, which came into law in 2008, amends the Controlled Substances Act to address online pharmacies.
+Conflict of laws in cyberspace is a major hurdle for harmonization of legal framework for e-commerce around the world. In order to give a uniformity to e-commerce law around the world, many countries adopted the UNCITRAL Model Law on Electronic Commerce (1996).
+Internationally there is the International Consumer Protection and Enforcement Network (ICPEN), which was formed in 1991 from an informal network of government customer fair trade organisations. The purpose was stated as being to find ways of co-operating on tackling consumer problems connected with cross-border transactions in both goods and services, and to help ensure exchanges of information among the participants for mutual benefit and understanding. From this came Econsumer.gov, an ICPEN initiative since April 2001. It is a portal to report complaints about online and related transactions with foreign companies.
+There is also Asia Pacific Economic Cooperation. APEC was established in 1989 with the vision of achieving stability, security and prosperity for the region through free and open trade and investment. APEC has an Electronic Commerce Steering Group as well as working on common privacy regulations throughout the APEC region.
+In Australia, trade is covered under Australian Treasury Guidelines for electronic commerce and the Australian Competition & Consumer Commission regulates and offers advice on how to deal with businesses online, and offers specific advice on what happens if things go wrong.
+In Azerbaijan, e-commerce is governed by the Law on Electronic Commerce (No. 908-IIQ of 10 May 2005). It defines e-commerce as the sale of goods, works and services through information systems, including online delivery of e-books, music, audio and video, graphics, virtual games and software (Article 1.0.1). The law does not apply to the financial market, including insurance and securities (Article 2.1), or to contracts that require notarisation or state registration (Article 2.3). Contracts between seller and buyer are concluded in the form of an electronic document, and an offer may be sent by an automated information system programmed by the offeror (Articles 7.1–7.2). Regardless of the payment method, a buyer may withdraw from the contract within seven working days without penalty and without giving reasons (Article 9.1); the seller must then refund the payment within seven days, and only the cost of returning the goods may be charged to the buyer (Article 9.4), with exceptions for certain types of contracts (Article 9.5).
+The European Union undertook an extensive enquiry into e-commerce in 2015–16 which observed significant growth in the development of e-commerce, along with some developments which raised concerns, such as increased use of selective distribution systems, which allow manufacturers to control routes to market, and "increased use of contractual restrictions to better control product distribution". The European Commission felt that some emerging practices might be justified if they could improve the quality of product distribution, but "others may unduly prevent consumers from benefiting from greater product choice and lower prices in e-commerce and therefore warrant Commission action" in order to promote compliance with EU competition rules.

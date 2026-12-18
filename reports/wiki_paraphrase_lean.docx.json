@@ -1,0 +1,63 @@
+{
+  "document_id": "wiki_paraphrase_lean.docx",
+  "file_type": "docx",
+  "status": "ok",
+  "warnings": [],
+  "total_integrity_risk": 66.2,
+  "risk_level": "high",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 66.2,
+    "ai_generated_probability": 0.0
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [
+    {
+      "chunk_id": "wiki_paraphrase_lean.docx#000",
+      "location": "page 1",
+      "text": "Lean production is a way of running a business around three ideas: make only what is required at the moment it is required, fix problems the instant they appear, and let employees themselves improve how the work is done. The central aim is to cut out every activity that adds nothing for the customer. Just-in-time methods deal narrowly with when stock arrives so that carrying costs fall, whereas l…",
+      "source": "local_kb",
+      "source_title": "Lean manufacturing",
+      "source_url": "https://en.wikipedia.org/wiki/Lean_manufacturing",
+      "reference_text": "Lean manufacturing is a management system built on three principles: produce only what is needed, when it is needed; correct abnormalities as soon as they occur; and empower workers to improve the process themselves. At its core, Lean eliminates activities that do not add value for the customer. Where just-in-time (JIT) manufacturing focuses on inventory strategy — receiving goods only as needed…",
+      "similarity_score": 0.8226
+    }
+  ],
+  "matched_documents": {},
+  "ai_detail": {
+    "reliable": false,
+    "note": "160 words: single short window, treat as weak evidence",
+    "window_probabilities": [
+      0.0
+    ],
+    "flagged_windows": []
+  },
+  "boilerplate": {
+    "words_removed": 0,
+    "share_of_text": 0.0,
+    "examples": []
+  },
+  "external_sources": {
+    "used": [
+      "local_kb"
+    ],
+    "failures": []
+  },
+  "stats": {
+    "n_pages": 2,
+    "page_basis": "explicit_breaks",
+    "n_units": 6,
+    "n_chunks": 2,
+    "n_words": 160,
+    "seconds": 0.01,
+    "template_words_removed": 0,
+    "n_chunks_after_template_filter": 2
+  },
+  "explanations": [
+    "Overall integrity risk 66.2/100 (high); it is the strongest of the three signals (peer 0.0%, external 66.2%, AI 0.00 x0.7).",
+    "Peer similarity: no passage reached the match threshold (0.75) against any other submission (closest chunk score 0.60).",
+    "External similarity: 66.2% of the text closely matches published reference material: Lean manufacturing (local_kb).",
+    "AI-generated probability 0.00. This is a statistical estimate trained on 2022-era ChatGPT text; a HIGH value is a reason to look closer, a LOW value does not prove human authorship (newer models can score low). (160 words: single short window, treat as weak evidence)"
+  ]
+}

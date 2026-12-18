@@ -1,0 +1,57 @@
+{
+  "document_id": "case_ai_generated.docx",
+  "file_type": "docx",
+  "status": "ok",
+  "warnings": [],
+  "total_integrity_risk": 8.7,
+  "risk_level": "low",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 0.124
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "matched_documents": {},
+  "ai_detail": {
+    "reliable": true,
+    "note": "",
+    "window_probabilities": [
+      0.124
+    ],
+    "flagged_windows": []
+  },
+  "boilerplate": {
+    "words_removed": 153,
+    "share_of_text": 0.417,
+    "examples": [
+      "CASE COMPETITION 2026 - ROUND 1: MERIDIAN CYCLES",
+      "Case brief: Meridian Cycles is a mid-sized manufacturer of urban commuter bicycles with annual revenue of 240 million dollars, selling through 600 independent…",
+      "In the third quarter, operating margins contracted by 4.2 percent because of rising component costs, port delays, and a sudden shortage of aluminium frames fro…"
+    ]
+  },
+  "external_sources": {
+    "used": [
+      "local_kb"
+    ],
+    "failures": []
+  },
+  "stats": {
+    "n_pages": 2,
+    "page_basis": "explicit_breaks",
+    "n_units": 19,
+    "n_chunks": 5,
+    "n_words": 395,
+    "seconds": 0.01,
+    "template_words_removed": 153,
+    "n_chunks_after_template_filter": 3
+  },
+  "explanations": [
+    "Overall integrity risk 8.7/100 (low); it is the strongest of the three signals (peer 0.0%, external 0.0%, AI 0.12 x0.7).",
+    "Peer similarity: no passage reached the match threshold (0.75) against any other submission (closest chunk score 0.67).",
+    "Boilerplate discounted: 153 words (42% of the text) appear in a large share of the batch (shared prompt / template text) and were excluded from matching, so they do not raise the score.",
+    "External similarity: no close match in the offline reference library (online sources were not used).",
+    "AI-generated probability 0.12. This is a statistical estimate trained on 2022-era ChatGPT text; a HIGH value is a reason to look closer, a LOW value does not prove human authorship (newer models can score low)."
+  ]
+}

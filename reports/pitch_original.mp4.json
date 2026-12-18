@@ -1,0 +1,53 @@
+{
+  "document_id": "pitch_original.mp4",
+  "file_type": "video",
+  "status": "ok",
+  "warnings": [],
+  "total_integrity_risk": 0.0,
+  "risk_level": "low",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 0.0
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "matched_documents": {},
+  "ai_detail": {
+    "reliable": false,
+    "note": "61 words: single short window, treat as weak evidence",
+    "window_probabilities": [
+      0.0
+    ],
+    "flagged_windows": []
+  },
+  "boilerplate": {
+    "words_removed": 0,
+    "share_of_text": 0.0,
+    "examples": []
+  },
+  "external_sources": {
+    "used": [
+      "local_kb"
+    ],
+    "failures": []
+  },
+  "stats": {
+    "duration_s": 20.3,
+    "language": "en",
+    "whisper_model": "small",
+    "n_units": 6,
+    "n_chunks": 1,
+    "n_words": 61,
+    "seconds": 3.84,
+    "template_words_removed": 0,
+    "n_chunks_after_template_filter": 1
+  },
+  "explanations": [
+    "Overall integrity risk 0.0/100 (low); it is the strongest of the three signals (peer 0.0%, external 0.0%, AI 0.00 x0.7).",
+    "Peer similarity: no passage reached the match threshold (0.75) against any other submission (closest chunk score 0.27).",
+    "External similarity: no close match in the offline reference library (online sources were not used).",
+    "AI-generated probability 0.00. This is a statistical estimate trained on 2022-era ChatGPT text; a HIGH value is a reason to look closer, a LOW value does not prove human authorship (newer models can score low). (61 words: single short window, treat as weak evidence)"
+  ]
+}

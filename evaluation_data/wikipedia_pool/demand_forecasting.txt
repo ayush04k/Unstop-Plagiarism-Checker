@@ -1,0 +1,65 @@
+Demand forecasting
+Source: https://en.wikipedia.org/wiki/Demand_forecasting (revision 1375725813). Wikipedia, CC BY-SA 4.0.
+
+Demand forecasting, also known as demand planning and sales forecasting (DP&SF), involves the prediction of the quantity of goods and services that will be demanded by consumers or business customers at a future point in time, conditional on a specified forecast horizon and information set. More specifically, the methods of demand forecasting entail using predictive analytics to estimate customer demand in consideration of key economic conditions. This is an important tool in optimizing business profitability through efficient supply chain management. Demand forecasting methods are divided into two major categories, qualitative and quantitative methods:
+
+Qualitative methods are based on expert opinion and information gathered from the field. This method is mostly used in situations when there is minimal data available for analysis, such as when a business or product has recently been introduced to the market.
+Quantitative methods use available data and analytical tools in order to produce predictions.
+Demand forecasting may be used in resource allocation, inventory management, assessing future capacity requirements, or making decisions on whether to enter a new market.
+Customer demand planning (CDP) is a business planning process that allows sales teams to develop demand forecasts.
+
+
+== Importance of demand forecasting for businesses ==
+Demand forecasting plays an important role for businesses in different industries, particularly with regard to mitigating the risks associated with particular business activities. However, demand forecasting is known to be a challenging task for businesses due to the intricacies of analysis, specifically quantitative analysis. Nevertheless, understanding customer needs is an indispensable part of any industry in order for business activities to be implemented efficiently and more appropriately respond to market needs. If businesses are able to forecast demand effectively, several benefits can be accrued. These include, but are not limited to, waste reduction, optimized allocation of resources, and potentially large increases in sales and revenue.
+Some of the reasons why businesses require demand forecasting include:
+
+Meeting goals - Most successful organisations will have pre-determined growth trajectories and long-term plans to ensure the business is operating at an ideal output. By having an understanding of future demand markets, businesses can be proactive in ensuring that goals will be met in this business environment.
+Business decisions - In reference to meeting goals, by having a thorough understanding of future industry demand, management and key board members can make strategic business decisions that encourage higher profitability and growth. These decisions are generally associated with the concepts of capacity, market targeting, raw material acquisition and understanding vendor contract direction.
+Growth - By having an accurate understanding of future forecasts, companies can gauge the need for expansion within a timeframe that allows them to do so cost effectively.
+Human capital management -  If there is a rapid demand increase in an industry but a business does not have enough employees to satisfy the sales orders, consumer loyalty may be adversely affected as customers are forced to purchase from competitors.
+Financial planning - It is crucial to understand demand forecasts in order to efficiently budget for future operations in terms of factors such as cash flow, inventory accounting and general operational costs. The use of an accurate demand forecasting model can result in significant decreases in operational costs for businesses, since less safety stock is required to be held.
+
+
+== Methods for forecasting demand ==
+There are various statistical and econometric analyses used for forecasting demand. Forecasting demand can be broken down into seven stage process, the seven stages are described as:
+
+
+=== Stage 1: statement of a theory or hypothesis ===
+The first step to forecast demand is to determine a set of objectives or information to derive different business strategies. These objectives are based on a set of hypotheses that usually come from a mixture of economic theory or previous empirical studies. For example, a manager may wish to find what the optimal price and production amount would be for a new product, based on how demand elasticity affected past company sales.
+
+
+=== Stage 2: model specification ===
+There are many different econometric models which differ depending on the analysis that managers wish to perform. The type of model that is chosen to forecast demand depends on many different aspects such as the type of data obtained or the number of observations, etc. In this stage it is important to define the type of variables that will be used to forecast demand. Regression analysis is the main statistical method for forecasting. There are many different types of regression analysis, but fundamentally they provide an analysis of how one or multiple variables affect the dependent variable being measured. An example of a model for forecasting demand is M. Roodman's (1986) demand forecasting regression model for measuring the seasonality effects on a data point being measured. The model was based on a linear regression model, and is used to measure linear trends based on seasonal cycles and their effects on demand i.e. the seasonal demand for a product based on sales in summer and winter.
+The linear regression model is described as:
+
+Yi=β0+β1Xi+e
+Where Yi is the dependent variable, β0 is the intercept, β1 is the slope coefficient, Xi is the independent variable and e is the error term.
+M. Roodman's demand forecasting model is based on linear regression and is described as:
+
+λq={t∣t=1,…,n and tmodQ=q}q=1,…,Q
+λq is defined as the set of all t - indices for quarter q. The process that generates the data for all periods t that fall in quarter q is given by:
+
+Yt=(β+τ×t)×σq+e
+Yt = the datum for period
+β = base demand at the beginning of the time series horizon
+τ = the linear trend per quarter
+σq = the multiplicative seasonal factor for the quarter
+e = a disturbance term
+
+
+=== Stage 3: data collection ===
+Once the type of model is specified in stage 2, the data and the method of collecting data must be specified. The model must be specified first in order to determine the variables which need to be collected. Conversely, when deciding on the desired forecasting model, the available data or methods to collect data need to be considered in order to formulate the correct model. Gathering Time series data and cross-sectional data are the different collection methods that may be used. Time series data are based on historical observations taken sequentially in time. These observations are used to derive relevant statistics, characteristics, and insight from the data. The data points that may be collected using time series data may be sales, prices, manufacturing costs, and their corresponding time intervals i.e., weekly, monthly, quarterly, annually, or any other regular interval. Cross-sectional data refers to data collected on a single entity at different periods of time. Cross-sectional data used in demand forecasting usually depicts a data point gathered from an individual, firm, industry, or area. For example, sales for Firm A during quarter 1. This type of data encapsulates a variety of data points which resulted in the final data point. The subset of data points may not be observable or feasible to determine but can be a practical method for adding precision to the demand forecast model. The source for the data can be found via the firm's records, commercial or private agencies, or official sources.
+
+
+=== Stage 4: estimation of parameters ===
+Once the model and data are obtained then the values can be computed to determine the effects the independent variables have on the dependent variable in focus. Using the linear regression model as an example of estimating parameters, the following steps are taken:
+Linear regression formula:
+
+Yi=β0+β1Xi+e
+The first step is to find the line that minimizes the sum of the squares of the difference between the observed values of the dependent variable and the fitted values from the line. This is expressed as Ŷi=β0+β1Xi which minimizes Σ(Yi−Yî)2 and Yî=β0,  the fitted value from the regression line.
+β0 and β1 also need to be represented to find the intercept and slope of the line. The method of determining β0 and β1 is to use partial differentiation with respect to both β0 and β1 by setting both expressions equal to zero and solving them simultaneously. The method for omitting these variables is described below:
+
+β1=nΣXY−ΣXΣynΣX2−(ΣX)2β0=ΣYn−β1ΣXn
+
+
+=== Stage 5: checking the accuracy of the model ===

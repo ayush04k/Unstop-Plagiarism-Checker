@@ -1,0 +1,48 @@
+# Evaluation article pool (Wikipedia, CC BY-SA 4.0)
+
+- **Logistics** - Source: https://en.wikipedia.org/wiki/Logistics (revision 1390822131). Wikipedia, CC BY-SA 4.0.
+- **Warehouse** - Source: https://en.wikipedia.org/wiki/Warehouse (revision 1391922320). Wikipedia, CC BY-SA 4.0.
+- **Kanban** - Source: https://en.wikipedia.org/wiki/Kanban (revision 1372576004). Wikipedia, CC BY-SA 4.0.
+- **Six Sigma** - Source: https://en.wikipedia.org/wiki/Six_Sigma (revision 1383079006). Wikipedia, CC BY-SA 4.0.
+- **Total quality management** - Source: https://en.wikipedia.org/wiki/Total_quality_management (revision 1369784668). Wikipedia, CC BY-SA 4.0.
+- **Procurement** - Source: https://en.wikipedia.org/wiki/Procurement (revision 1383756889). Wikipedia, CC BY-SA 4.0.
+- **Demand forecasting** - Source: https://en.wikipedia.org/wiki/Demand_forecasting (revision 1375725813). Wikipedia, CC BY-SA 4.0.
+- **Economies of scale** - Source: https://en.wikipedia.org/wiki/Economies_of_scale (revision 1383333805). Wikipedia, CC BY-SA 4.0.
+- **Assembly line** - Source: https://en.wikipedia.org/wiki/Assembly_line (revision 1389565134). Wikipedia, CC BY-SA 4.0.
+- **Intermodal container** - Source: https://en.wikipedia.org/wiki/Intermodal_container (revision 1390195089). Wikipedia, CC BY-SA 4.0.
+- **Freight transport** - Source: https://en.wikipedia.org/wiki/Freight_transport (revision 1390178811). Wikipedia, CC BY-SA 4.0.
+- **Quality control** - Source: https://en.wikipedia.org/wiki/Quality_control (revision 1387769493). Wikipedia, CC BY-SA 4.0.
+- **Operations management** - Source: https://en.wikipedia.org/wiki/Operations_management (revision 1384526266). Wikipedia, CC BY-SA 4.0.
+- **Enterprise resource planning** - Source: https://en.wikipedia.org/wiki/Enterprise_resource_planning (revision 1390553819). Wikipedia, CC BY-SA 4.0.
+- **Customer relationship management** - Source: https://en.wikipedia.org/wiki/Customer_relationship_management (revision 1392057586). Wikipedia, CC BY-SA 4.0.
+- **Price elasticity of demand** - Source: https://en.wikipedia.org/wiki/Price_elasticity_of_demand (revision 1384088214). Wikipedia, CC BY-SA 4.0.
+- **Marketing mix** - Source: https://en.wikipedia.org/wiki/Marketing_mix (revision 1388086128). Wikipedia, CC BY-SA 4.0.
+- **Market segmentation** - Source: https://en.wikipedia.org/wiki/Market_segmentation (revision 1384980387). Wikipedia, CC BY-SA 4.0.
+- **Competitive advantage** - Source: https://en.wikipedia.org/wiki/Competitive_advantage (revision 1388833855). Wikipedia, CC BY-SA 4.0.
+- **Strategic management** - Source: https://en.wikipedia.org/wiki/Strategic_management (revision 1386393182). Wikipedia, CC BY-SA 4.0.
+- **SWOT analysis** - Source: https://en.wikipedia.org/wiki/SWOT_analysis (revision 1391400257). Wikipedia, CC BY-SA 4.0.
+- **Porter's five forces analysis** - Source: https://en.wikipedia.org/wiki/Porter%27s_five_forces_analysis (revision 1391949077). Wikipedia, CC BY-SA 4.0.
+- **Balanced scorecard** - Source: https://en.wikipedia.org/wiki/Balanced_scorecard (revision 1389137538). Wikipedia, CC BY-SA 4.0.
+- **Corporate social responsibility** - Source: https://en.wikipedia.org/wiki/Corporate_social_responsibility (revision 1391635497). Wikipedia, CC BY-SA 4.0.
+- **E-commerce** - Source: https://en.wikipedia.org/wiki/E-commerce (revision 1391651064). Wikipedia, CC BY-SA 4.0.
+- **Franchising** - Source: https://en.wikipedia.org/wiki/Franchising (revision 1391893983). Wikipedia, CC BY-SA 4.0.
+- **Photosynthesis** - Source: https://en.wikipedia.org/wiki/Photosynthesis (revision 1390736525). Wikipedia, CC BY-SA 4.0.
+- **Plate tectonics** - Source: https://en.wikipedia.org/wiki/Plate_tectonics (revision 1390066015). Wikipedia, CC BY-SA 4.0.
+- **Volcano** - Source: https://en.wikipedia.org/wiki/Volcano (revision 1390785106). Wikipedia, CC BY-SA 4.0.
+- **Coffee** - Source: https://en.wikipedia.org/wiki/Coffee (revision 1392147729). Wikipedia, CC BY-SA 4.0.
+- **Solar power** - Source: https://en.wikipedia.org/wiki/Solar_power (revision 1392077644). Wikipedia, CC BY-SA 4.0.
+- **Wind power** - Source: https://en.wikipedia.org/wiki/Wind_power (revision 1391649772). Wikipedia, CC BY-SA 4.0.
+- **Electric car** - Source: https://en.wikipedia.org/wiki/Electric_car (revision 1392026747). Wikipedia, CC BY-SA 4.0.
+- **Telescope** - Source: https://en.wikipedia.org/wiki/Telescope (revision 1387365661). Wikipedia, CC BY-SA 4.0.
+- **Printing press** - Source: https://en.wikipedia.org/wiki/Printing_press (revision 1389929880). Wikipedia, CC BY-SA 4.0.
+- **Antibiotic** - Source: https://en.wikipedia.org/wiki/Antibiotic (revision 1391193207). Wikipedia, CC BY-SA 4.0.
+- **Glacier** - Source: https://en.wikipedia.org/wiki/Glacier (revision 1389978111). Wikipedia, CC BY-SA 4.0.
+- **Chess** - Source: https://en.wikipedia.org/wiki/Chess (revision 1391507586). Wikipedia, CC BY-SA 4.0.
+- **Jazz** - Source: https://en.wikipedia.org/wiki/Jazz (revision 1389826494). Wikipedia, CC BY-SA 4.0.
+- **Marathon** - Source: https://en.wikipedia.org/wiki/Marathon (revision 1392031972). Wikipedia, CC BY-SA 4.0.
+- **Renaissance** - Source: https://en.wikipedia.org/wiki/Renaissance (revision 1391126871). Wikipedia, CC BY-SA 4.0.
+- **Honey bee** - Source: https://en.wikipedia.org/wiki/Honey_bee (revision 1391213710). Wikipedia, CC BY-SA 4.0.
+- **Coral reef** - Source: https://en.wikipedia.org/wiki/Coral_reef (revision 1391204360). Wikipedia, CC BY-SA 4.0.
+- **Mount Everest** - Source: https://en.wikipedia.org/wiki/Mount_Everest (revision 1392090992). Wikipedia, CC BY-SA 4.0.
+- **Bridge** - Source: https://en.wikipedia.org/wiki/Bridge (revision 1391940564). Wikipedia, CC BY-SA 4.0.
+- **Tea** - Source: https://en.wikipedia.org/wiki/Tea (revision 1391025960). Wikipedia, CC BY-SA 4.0.

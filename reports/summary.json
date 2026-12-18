@@ -1,0 +1,211 @@
+{
+  "run": {
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "whisper_model": "small",
+    "similarity_threshold": 0.75,
+    "index_backend": "faiss-flat",
+    "online_external": false,
+    "external_source_status": {
+      "wikipedia": "disabled",
+      "openalex": "disabled",
+      "arxiv": "disabled"
+    },
+    "seconds": 41.6
+  },
+  "n_documents": 18,
+  "n_assessed": 15,
+  "n_not_assessed": 3,
+  "risk_counts": {
+    "high": 8,
+    "medium": 0,
+    "low": 7,
+    "not_assessed": 3
+  },
+  "documents": [
+    {
+      "document_id": "case_ai_generated.docx",
+      "risk": 8.7,
+      "level": "low",
+      "peer": 0.0,
+      "external": 0.0,
+      "ai": 0.124,
+      "status": "ok"
+    },
+    {
+      "document_id": "case_alpha.pdf",
+      "risk": 100.0,
+      "level": "high",
+      "peer": 100.0,
+      "external": 0.0,
+      "ai": 0.0,
+      "status": "ok"
+    },
+    {
+      "document_id": "case_alpha_copy.pdf",
+      "risk": 100.0,
+      "level": "high",
+      "peer": 100.0,
+      "external": 0.0,
+      "ai": 0.0,
+      "status": "ok"
+    },
+    {
+      "document_id": "case_beta.pdf",
+      "risk": 0.0,
+      "level": "low",
+      "peer": 0.0,
+      "external": 0.0,
+      "ai": 0.0,
+      "status": "ok"
+    },
+    {
+      "document_id": "case_delta.pdf",
+      "risk": 0.0,
+      "level": "low",
+      "peer": 0.0,
+      "external": 0.0,
+      "ai": 0.0,
+      "status": "ok"
+    },
+    {
+      "document_id": "case_epsilon.docx",
+      "risk": 0.0,
+      "level": "low",
+      "peer": 0.0,
+      "external": 0.0,
+      "ai": 0.0,
+      "status": "ok"
+    },
+    {
+      "document_id": "case_gamma.pdf",
+      "risk": 0.0,
+      "level": "low",
+      "peer": 0.0,
+      "external": 0.0,
+      "ai": 0.0,
+      "status": "ok"
+    },
+    {
+      "document_id": "case_zeta.docx",
+      "risk": 0.0,
+      "level": "low",
+      "peer": 0.0,
+      "external": 0.0,
+      "ai": 0.0,
+      "status": "ok"
+    },
+    {
+      "document_id": "corrupt_not_a_docx.docx",
+      "risk": null,
+      "level": "not_assessed",
+      "peer": null,
+      "external": null,
+      "ai": null,
+      "status": "failed"
+    },
+    {
+      "document_id": "empty_zero_byte.pdf",
+      "risk": null,
+      "level": "not_assessed",
+      "peer": null,
+      "external": null,
+      "ai": null,
+      "status": "failed"
+    },
+    {
+      "document_id": "pitch_crossmodal.mp4",
+      "risk": 100.0,
+      "level": "high",
+      "peer": 100.0,
+      "external": 0.0,
+      "ai": 0.0,
+      "status": "ok"
+    },
+    {
+      "document_id": "pitch_original.mp4",
+      "risk": 0.0,
+      "level": "low",
+      "peer": 0.0,
+      "external": 0.0,
+      "ai": 0.0,
+      "status": "ok"
+    },
+    {
+      "document_id": "pitch_silent.mp4",
+      "risk": null,
+      "level": "not_assessed",
+      "peer": null,
+      "external": null,
+      "ai": null,
+      "status": "skipped"
+    },
+    {
+      "document_id": "pitch_wiki_readaloud.mp4",
+      "risk": 100.0,
+      "level": "high",
+      "peer": 0.0,
+      "external": 100.0,
+      "ai": 0.126,
+      "status": "ok"
+    },
+    {
+      "document_id": "urban_agri_reworded.docx",
+      "risk": 100.0,
+      "level": "high",
+      "peer": 100.0,
+      "external": 0.0,
+      "ai": 0.0,
+      "status": "ok"
+    },
+    {
+      "document_id": "urban_agri_source.docx",
+      "risk": 77.8,
+      "level": "high",
+      "peer": 77.8,
+      "external": 0.0,
+      "ai": 0.001,
+      "status": "ok"
+    },
+    {
+      "document_id": "wiki_copy_vertical_integration.pdf",
+      "risk": 75.2,
+      "level": "high",
+      "peer": 0.0,
+      "external": 75.2,
+      "ai": 0.003,
+      "status": "ok"
+    },
+    {
+      "document_id": "wiki_paraphrase_lean.docx",
+      "risk": 66.2,
+      "level": "high",
+      "peer": 0.0,
+      "external": 66.2,
+      "ai": 0.0,
+      "status": "ok"
+    }
+  ],
+  "matched_pairs": [
+    {
+      "a": "case_alpha.pdf",
+      "b": "case_alpha_copy.pdf",
+      "score": 1.0
+    },
+    {
+      "a": "case_alpha.pdf",
+      "b": "pitch_crossmodal.mp4",
+      "score": 0.9597
+    },
+    {
+      "a": "case_alpha_copy.pdf",
+      "b": "pitch_crossmodal.mp4",
+      "score": 0.9597
+    },
+    {
+      "a": "urban_agri_reworded.docx",
+      "b": "urban_agri_source.docx",
+      "score": 0.8097
+    }
+  ],
+  "threshold": 0.75
+}

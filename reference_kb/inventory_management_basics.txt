@@ -1,0 +1,5 @@
+Inventory Management Basics (synthetic reference article)
+
+Inventory management balances two opposing costs. Holding too much stock ties up cash and increases storage expenses, while holding too little risks stockouts and lost sales. Common tools include safety stock calculations, reorder points, and periodic review policies that adjust order quantities to observed demand.
+
+Modern systems add demand forecasting and automated alerts, but the underlying trade-off remains the same: service level against working capital.

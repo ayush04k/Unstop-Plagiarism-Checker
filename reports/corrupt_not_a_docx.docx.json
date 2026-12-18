@@ -1,0 +1,19 @@
+{
+  "document_id": "corrupt_not_a_docx.docx",
+  "file_type": "docx",
+  "status": "failed",
+  "warnings": [],
+  "total_integrity_risk": null,
+  "risk_level": "not_assessed",
+  "scores": {
+    "peer_similarity_percentage": null,
+    "external_similarity_percentage": null,
+    "ai_generated_probability": null
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": [
+    "This file could not be analysed and was NOT scored (status: failed). Reason: file is not a valid .docx (not a zip container). A missing score means 'not assessed', not 'clean'; the file should be reviewed manually."
+  ]
+}

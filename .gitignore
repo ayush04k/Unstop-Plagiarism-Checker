@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+scripts/.piper_voice/
+logs/
+evaluation_data/.cache/
+.cache/
+
+evaluation_data/ai_text/.raw/
+.venv/
+venv/
+*.zip

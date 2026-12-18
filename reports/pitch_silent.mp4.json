@@ -1,0 +1,19 @@
+{
+  "document_id": "pitch_silent.mp4",
+  "file_type": "video",
+  "status": "skipped",
+  "warnings": [],
+  "total_integrity_risk": null,
+  "risk_level": "not_assessed",
+  "scores": {
+    "peer_similarity_percentage": null,
+    "external_similarity_percentage": null,
+    "ai_generated_probability": null
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": [
+    "This file could not be analysed and was NOT scored (status: skipped). Reason: video has no audio track. A missing score means 'not assessed', not 'clean'; the file should be reviewed manually."
+  ]
+}
